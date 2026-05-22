@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Search Books</title>
+  <title>Student Book Library</title>
 
   <style>
 
@@ -12,9 +12,9 @@
     }
 
     .box{
-      width:400px;
+      width:500px;
       background:white;
-      margin:100px auto;
+      margin:50px auto;
       padding:30px;
       border-radius:10px;
       box-shadow:0 0 10px gray;
@@ -34,12 +34,23 @@
       border:none;
       border-radius:5px;
       font-size:16px;
+      cursor:pointer;
     }
 
     #result{
       margin-top:20px;
       font-size:20px;
       color:green;
+    }
+
+    ul{
+      text-align:left;
+      margin-top:20px;
+    }
+
+    li{
+      padding:8px;
+      font-size:18px;
     }
 
   </style>
@@ -49,10 +60,11 @@
 
 <div class="box">
 
-<h2>Search Books</h2>
+<h2>Student Book Sharing Platform</h2>
 
-<input type="text" id="book"
-placeholder="Enter Book Name">
+<input type="text"
+id="book"
+placeholder="Search Book">
 
 <br>
 
@@ -61,6 +73,22 @@ Search
 </button>
 
 <div id="result"></div>
+
+<h3>Uploaded Books</h3>
+
+<ul id="bookList">
+
+<li>Bhagvad Gita</li>
+<li>Ramayanam</li>
+<li>Mahabharatam</li>
+<li>Stories Books</li>
+<li>Physics</li>
+<li>Mathematics</li>
+<li>C Programming</li>
+<li>Java</li>
+<li>Python</li>
+
+</ul>
 
 </div>
 
@@ -81,10 +109,7 @@ let books = [
 "mathematics",
 "c programming",
 "java",
-"python",
-"english grammar",
-"biology",
-"chemistry"
+"python"
 
 ];
 

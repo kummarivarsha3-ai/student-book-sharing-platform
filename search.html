@@ -4,6 +4,7 @@
   <title>Search Books</title>
 
   <style>
+
     body{
       font-family:Arial;
       background:#f2f2f2;
@@ -11,7 +12,7 @@
     }
 
     .box{
-      width:350px;
+      width:400px;
       background:white;
       margin:100px auto;
       padding:30px;
@@ -23,6 +24,7 @@
       width:90%;
       padding:10px;
       margin:10px;
+      font-size:16px;
     }
 
     button{
@@ -31,19 +33,78 @@
       color:white;
       border:none;
       border-radius:5px;
+      font-size:16px;
     }
+
+    #result{
+      margin-top:20px;
+      font-size:20px;
+      color:green;
+    }
+
   </style>
 </head>
 
 <body>
 
 <div class="box">
-  <h2>Search Books</h2>
 
-  <input type="text" placeholder="Search Book"><br>
+<h2>Search Books</h2>
 
-  <button>Search</button>
+<input type="text" id="book"
+placeholder="Enter Book Name">
+
+<br>
+
+<button onclick="searchBook()">
+Search
+</button>
+
+<div id="result"></div>
+
 </div>
+
+<script>
+
+function searchBook(){
+
+let book =
+document.getElementById("book").value.toLowerCase();
+
+let books = [
+
+"bhagvad gita",
+"ramayanam",
+"mahabharatam",
+"stories books",
+"physics",
+"mathematics",
+"c programming",
+"java",
+"python",
+"english grammar",
+"biology",
+"chemistry"
+
+];
+
+if(books.includes(book)){
+
+document.getElementById("result").innerHTML =
+"✅ Book Available";
+
+}
+
+else{
+
+document.getElementById("result").innerHTML =
+"❌ Book Not Found";
+
+}
+
+}
+
+</script>
 
 </body>
 </html>
